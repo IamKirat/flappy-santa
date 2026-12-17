@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://yctj28k35l4f"]
+
+[ext_resource type="Script" uid="uid://dg7ujn65021ph" path="res://scene/chimney_gate.gd" id="1_084fg"]
+
+[node name="ChimneyGate" type="Node2D" unique_id=2035919898]
+script = ExtResource("1_084fg")

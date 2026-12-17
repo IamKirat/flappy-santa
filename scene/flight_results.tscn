@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://ceogcbuk7uyyl"]
+
+[ext_resource type="Script" uid="uid://cxxfdogr2u5h4" path="res://scene/flight_results.gd" id="1_cf4th"]
+
+[node name="FlightResults" type="Control" unique_id=1015025081]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_cf4th")

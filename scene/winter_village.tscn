@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://f6t0b5b8gr5q"]
+
+[ext_resource type="Script" uid="uid://dcgwkqmhdfnob" path="res://scene/winter_village.gd" id="1_s1pwh"]
+
+[node name="WinterVillage" type="Node2D" unique_id=1278546277]
+script = ExtResource("1_s1pwh")

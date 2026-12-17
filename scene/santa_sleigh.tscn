@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://dbsrdv1kl3iib"]
+
+[ext_resource type="Script" uid="uid://crgd4br0c2pw6" path="res://scene/santa_sleigh.gd" id="1_fetkj"]
+
+[node name="SantaSleigh" type="CharacterBody2D" unique_id=871469639]
+script = ExtResource("1_fetkj")

@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://c7iufv8r5fkdk"]
+
+[ext_resource type="Script" uid="uid://bndy4q8iyjmcg" path="res://scene/rush_present.gd" id="1_n8ax6"]
+
+[node name="RushPresent" type="Node2D" unique_id=598448520]
+script = ExtResource("1_n8ax6")
